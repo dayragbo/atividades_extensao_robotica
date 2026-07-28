@@ -50,7 +50,7 @@ void loop() {
       resposta += tecla;
       lcd.clear();
       lcd.setCursor(0,0);
-      lcd.print("4 . 5 = ?");
+      lcd.print("4 X 5 = ?");
       lcd.setCursor(0,1);
       lcd.print(resposta);
     }
@@ -96,5 +96,5 @@ void mostrarPergunta() {
   lcd.setCursor(0,0);
   lcd.print("Robo Entregador");
   lcd.setCursor(0,1);
-  lcd.print("4 . 5 = ?");
+  lcd.print("4 X 5 = ?");
 }
